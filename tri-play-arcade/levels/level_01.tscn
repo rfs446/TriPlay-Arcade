@@ -1,7 +1,10 @@
-[gd_scene format=3 uid="uid://dmvtmghqsvq3d"]
+[gd_scene format=4 uid="uid://dmvtmghqsvq3d"]
 
 [ext_resource type="PackedScene" uid="uid://fibp1dp7ka36" path="res://entities/player.tscn" id="1_gg43x"]
 [ext_resource type="PackedScene" uid="uid://kmv76dl3o65p" path="res://entities/finish.tscn" id="1_q7ibo"]
+[ext_resource type="PackedScene" uid="uid://blal35jp45f2y" path="res://entities/moving_platform.tscn" id="2_gg43x"]
+[ext_resource type="PackedScene" uid="uid://bqfq0e0rnt0e2" path="res://entities/coin.tscn" id="2_mllcm"]
+[ext_resource type="PackedScene" uid="uid://c86ui872yfb71" path="res://entities/jump_pad.tscn" id="3_gg43x"]
 [ext_resource type="PackedScene" uid="uid://c2a6rnvk8niml" path="res://entities/block.tscn" id="4_gg43x"]
 [ext_resource type="PackedScene" uid="uid://buhe57vhepjxs" path="res://ui/hud.tscn" id="6_q7ibo"]
 
@@ -33,4 +36,17 @@ offset_right = 3612.0
 offset_bottom = 474.0
 color = Color(0.2206427, 0.370645, 0.14777039, 1)
 
+[node name="Coin" parent="." unique_id=1690565858 instance=ExtResource("2_mllcm")]
+position = Vector2(771, 372)
+
 [node name="Block" parent="." unique_id=1508995220 instance=ExtResource("4_gg43x")]
+tile_map_data = PackedByteArray("AAANAAsAAgAAAAAAAAAOAAoAAgAAAAAAAAAPAAkAAgAAAAAAAAAQAAgAAgAAAAAAAAARAAcAAgAAAAAAAAASAAYAAgAAAAAAAAADAAsAAgAAAAAAAAAEAAoAAgAAAAAAAAAFAAoAAgAAAAAAAAAGAAkAAgAAAAAAAAAHAAkAAgAAAAAAAAAIAAgAAgAAAAAAAAAJAAgAAgAAAAAAAAAKAAcAAgAAAAAAAAATAAYAAgAAAAAAAAAUAAcAAgAAAAAAAAAVAAgAAgAAAAAAAAAWAAkAAgAAAAAAAAAXAAoAAgAAAAAAAAAYAAsAAgAAAAAAAAALAAcAAgAAAAAAAAAMAAcAAgAAAAAAAAANAAcAAgAAAAAAAAAOAAcAAgAAAAAAAAAPAAcAAgAAAAAAAAAQAAcAAgAAAAAAAAA=")
+
+[node name="Coin2" parent="." unique_id=1864531447 instance=ExtResource("2_mllcm")]
+position = Vector2(1623, 571)
+
+[node name="JumpPad" parent="." unique_id=1049281196 instance=ExtResource("3_gg43x")]
+position = Vector2(463, 568)
+
+[node name="MovingPlatform" parent="." unique_id=621151428 instance=ExtResource("2_gg43x")]
+position = Vector2(1413, 454)

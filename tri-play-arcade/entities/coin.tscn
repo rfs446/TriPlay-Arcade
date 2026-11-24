@@ -4,9 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://pks3f1fit8fd" path="res://assets/coin.png" id="2_a182a"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_by8ks"]
-radius = 32.0
 
 [node name="Coin" type="Area2D" unique_id=1690565858]
+scale = Vector2(0.6, 0.6)
 script = ExtResource("1_cg25x")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=448239092]

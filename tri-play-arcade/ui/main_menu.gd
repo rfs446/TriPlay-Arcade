@@ -12,8 +12,12 @@ func _ready() -> void:
 # --- ГОЛОВНІ КНОПКИ ---
 func _on_play_button_pressed() -> void:
 	GameManager.coins = 0
-	get_tree().change_scene_to_file("res://levels/level_01.tscn")
+	get_tree().change_scene_to_file("res://levels/level_0.tscn")
+func _on_button_level_2_pressed() -> void:
+	get_tree().change_scene_to_file("res://levels/level_02.tscn")
 
+func _on_button_level_3_pressed() -> void:
+	get_tree().change_scene_to_file("res://levels/level_03.tscn")
 func _on_levels_button_pressed() -> void:
 	levels_panel.show()
 
@@ -26,12 +30,14 @@ func _on_quit_button_pressed() -> void:
 # --- ВКЛАДКА РІВНІВ ---
 func _on_level_1_btn_pressed() -> void:
 	GameManager.coins = 0
-	get_tree().change_scene_to_file("res://levels/level_01.tscn")
+	get_tree().change_scene_to_file("res://levels/level_0.tscn")
 
 func _on_level_2_btn_pressed() -> void:
-	# Розкоментуй рядок нижче, коли Катя створить level_02.tscn:
-	# get_tree().change_scene_to_file("res://levels/level_02.tscn")
-	print("Рівень 2 ще в розробці!")
+	get_tree().change_scene_to_file("res://levels/level_02.tscn")
+	#print("Рівень 2 ще в розробці!")
+func _on_level_3_btn_pressed() -> void:
+	get_tree().change_scene_to_file("res://levels/level_03.tscn")
+	
 
 func _on_close_levels_btn_pressed() -> void:
 	levels_panel.hide()

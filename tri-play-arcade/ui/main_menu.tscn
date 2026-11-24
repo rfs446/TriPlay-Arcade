@@ -1,0 +1,180 @@
+[gd_scene format=3 uid="uid://bpp4m387se6jp"]
+
+[ext_resource type="Script" uid="uid://7a1a1lig0him" path="res://ui/main_menu.gd" id="1_t7e0r"]
+
+[node name="MainMenu" type="Control" unique_id=2050778142]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_t7e0r")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1980643774]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_vertical = 2
+size_flags_vertical = 3
+color = Color(0.35052493, 0.31741363, 0.4263308, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=747299994]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -202.5625
+offset_top = -168.75
+offset_right = 202.5625
+offset_bottom = 168.75
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=408218844]
+layout_mode = 2
+text = "
+
+TRIPLAY ARCADE
+
+"
+horizontal_alignment = 1
+
+[node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=1039637729]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Грати"
+
+[node name="LevelsButton" type="Button" parent="VBoxContainer" unique_id=2003519219]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Рівні"
+
+[node name="QuitButton" type="Button" parent="VBoxContainer" unique_id=1564560684]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Вихід"
+
+[node name="SettingsButton" type="Button" parent="." unique_id=1152424886]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -92.0
+offset_right = -34.0
+offset_bottom = 54.0
+grow_horizontal = 0
+scale = Vector2(1.5, 1.5)
+text = "⚙"
+flat = true
+
+[node name="LevelsPanel" type="Panel" parent="." unique_id=1394885011]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -279.25
+offset_top = -177.25
+offset_right = 279.25
+offset_bottom = 177.25
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LevelsPanel" unique_id=244131377]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Level1Btn" type="Button" parent="LevelsPanel/VBoxContainer" unique_id=746952603]
+layout_mode = 2
+size_flags_vertical = 3
+text = "РІвень 1"
+
+[node name="Level2Btn" type="Button" parent="LevelsPanel/VBoxContainer" unique_id=1858998377]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Рівень 2
+"
+
+[node name="Level3Btn" type="Button" parent="LevelsPanel/VBoxContainer" unique_id=1959248467]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Рівень 3"
+
+[node name="CloseLevelsBtn" type="Button" parent="LevelsPanel/VBoxContainer" unique_id=1924312890]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Назад"
+
+[node name="SettingsPanel" type="Panel" parent="." unique_id=2105148027]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -279.0
+offset_top = -178.0
+offset_right = 278.0
+offset_bottom = 179.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel" unique_id=1822667775]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="SettingsPanel/VBoxContainer" unique_id=1046131097]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Налаштування"
+
+[node name="FullscreenCheck" type="CheckButton" parent="SettingsPanel/VBoxContainer" unique_id=1779375116]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+text = "Повноекранний режим"
+
+[node name="Label2" type="Label" parent="SettingsPanel/VBoxContainer" unique_id=47057769]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 10
+text = "Гучність звуку:"
+
+[node name="VolumeSlider" type="HSlider" parent="SettingsPanel/VBoxContainer" unique_id=1378134201]
+layout_mode = 2
+size_flags_vertical = 2
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="CloseSettingsBtn" type="Button" parent="SettingsPanel/VBoxContainer" unique_id=62766715]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Закрити"
+
+[connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/LevelsButton" to="." method="_on_levels_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]
+[connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="LevelsPanel/VBoxContainer/Level1Btn" to="." method="_on_level_1_btn_pressed"]
+[connection signal="pressed" from="LevelsPanel/VBoxContainer/Level2Btn" to="." method="_on_level_2_btn_pressed"]
+[connection signal="pressed" from="LevelsPanel/VBoxContainer/CloseLevelsBtn" to="." method="_on_close_levels_btn_pressed"]
+[connection signal="toggled" from="SettingsPanel/VBoxContainer/FullscreenCheck" to="." method="_on_fullscreen_check_toggled"]
+[connection signal="value_changed" from="SettingsPanel/VBoxContainer/VolumeSlider" to="." method="_on_volume_slider_value_changed"]
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/CloseSettingsBtn" to="." method="_on_close_settings_btn_pressed"]
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/CloseSettingsBtn" to="." method="_on_button_close_settings_btn_pressed"]

@@ -3,3 +3,6 @@
 [ext_resource type="PackedScene" uid="uid://dmvtmghqsvq3d" path="res://levels/level_0.tscn" id="1_nnn84"]
 
 [node name="Level_02" unique_id=1414430089 instance=ExtResource("1_nnn84")]
+
+[node name="Finish" parent="." index="2" unique_id=738538945]
+position = Vector2(1503, 719)

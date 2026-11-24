@@ -17,7 +17,7 @@ position = Vector2(-3, 16)
 position = Vector2(154, 737)
 
 [node name="Finish" parent="." unique_id=738538945 instance=ExtResource("1_q7ibo")]
-position = Vector2(2745, 719)
+position = Vector2(1930, 717)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1904607111]
 position = Vector2(571, 600)

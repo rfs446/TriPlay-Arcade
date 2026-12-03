@@ -247,10 +247,10 @@ layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -119.0
-offset_top = 2.0
-offset_right = -14.0
-offset_bottom = 118.0
+offset_left = -115.0
+offset_top = 8.0
+offset_right = -10.0
+offset_bottom = 124.0
 grow_horizontal = 0
 texture_normal = ExtResource("7_bgtsx")
 

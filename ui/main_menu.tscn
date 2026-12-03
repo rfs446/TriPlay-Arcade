@@ -1,6 +1,26 @@
 [gd_scene format=3 uid="uid://bpp4m387se6jp"]
 
 [ext_resource type="Script" uid="uid://7a1a1lig0him" path="res://ui/main_menu.gd" id="1_t7e0r"]
+[ext_resource type="Texture2D" uid="uid://bsxkgbg1qjihy" path="res://assets/menu_bg.png" id="2_0dkrt"]
+[ext_resource type="Texture2D" uid="uid://bf8lcs6ph873p" path="res://assets/menu_player.png" id="3_arv2f"]
+[ext_resource type="Texture2D" uid="uid://b0plbsrv1ylbv" path="res://assets/button_play.png" id="4_5klac"]
+[ext_resource type="Texture2D" uid="uid://g87kiecmameh" path="res://assets/button_levels.png" id="5_lsdqh"]
+[ext_resource type="Texture2D" uid="uid://bm6pidubr0nac" path="res://assets/QuitButton.png" id="6_jiymt"]
+[ext_resource type="Texture2D" uid="uid://by1gq6cfsgsk6" path="res://assets/button_settings.png" id="7_bgtsx"]
+[ext_resource type="Texture2D" uid="uid://bxovmck50wsko" path="res://assets/logo.png" id="8_kaxbk"]
+[ext_resource type="Texture2D" uid="uid://d35ibojbpf802" path="res://assets/coin_counter.png" id="9_0nobx"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xct66"]
+texture = ExtResource("4_5klac")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1y3wu"]
+texture = ExtResource("5_lsdqh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7d4dl"]
+texture = ExtResource("6_jiymt")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hp50w"]
+texture = ExtResource("7_bgtsx")
 
 [node name="MainMenu" type="Control" unique_id=2050778142]
 layout_mode = 3
@@ -11,7 +31,31 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_t7e0r")
 
+[node name="Background" type="TextureRect" parent="." unique_id=521489907]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_0dkrt")
+expand_mode = 1
+
+[node name="MenuPlayer" type="TextureRect" parent="." unique_id=933306797]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -9.0
+offset_top = -221.0
+offset_right = 583.0
+offset_bottom = 260.0
+grow_vertical = 2
+texture = ExtResource("3_arv2f")
+expand_mode = 1
+
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1980643774]
+visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -46,28 +90,30 @@ horizontal_alignment = 1
 [node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=1039637729]
 layout_mode = 2
 size_flags_vertical = 3
-text = "Грати"
+theme_override_styles/normal = SubResource("StyleBoxTexture_xct66")
 
 [node name="LevelsButton" type="Button" parent="VBoxContainer" unique_id=2003519219]
 layout_mode = 2
 size_flags_vertical = 3
-text = "Рівні"
+theme_override_styles/normal = SubResource("StyleBoxTexture_1y3wu")
 
 [node name="QuitButton" type="Button" parent="VBoxContainer" unique_id=1564560684]
 layout_mode = 2
 size_flags_vertical = 3
-text = "Вихід"
+theme_override_styles/normal = SubResource("StyleBoxTexture_7d4dl")
 
 [node name="SettingsButton" type="Button" parent="." unique_id=1152424886]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -92.0
-offset_right = -34.0
-offset_bottom = 54.0
+offset_left = -103.0
+offset_top = 6.0
+offset_right = -45.0
+offset_bottom = 60.0
 grow_horizontal = 0
 scale = Vector2(1.5, 1.5)
+theme_override_styles/normal = SubResource("StyleBoxTexture_hp50w")
 text = "⚙"
 flat = true
 
@@ -167,6 +213,47 @@ layout_mode = 2
 size_flags_vertical = 3
 text = "Закрити"
 
+[node name="GameLogo" type="TextureRect" parent="." unique_id=1063134540]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -264.0
+offset_top = -341.0
+offset_right = 282.0
+offset_bottom = -22.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_kaxbk")
+expand_mode = 1
+
+[node name="CoinCounter" type="TextureRect" parent="." unique_id=1730602653]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -1121.0
+offset_top = 18.0
+offset_right = -1004.0
+offset_bottom = 75.0
+grow_horizontal = 0
+texture = ExtResource("9_0nobx")
+expand_mode = 1
+
+[node name="SettingsTextureButton" type="TextureButton" parent="." unique_id=820084236]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -119.0
+offset_top = 2.0
+offset_right = -14.0
+offset_bottom = 118.0
+grow_horizontal = 0
+texture_normal = ExtResource("7_bgtsx")
+
 [connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/LevelsButton" to="." method="_on_levels_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]
@@ -178,3 +265,4 @@ text = "Закрити"
 [connection signal="value_changed" from="SettingsPanel/VBoxContainer/VolumeSlider" to="." method="_on_volume_slider_value_changed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/CloseSettingsBtn" to="." method="_on_close_settings_btn_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/CloseSettingsBtn" to="." method="_on_button_close_settings_btn_pressed"]
+[connection signal="pressed" from="SettingsTextureButton" to="." method="_on_settings_button_pressed"]

@@ -13,14 +13,65 @@
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xct66"]
 texture = ExtResource("4_5klac")
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_arv2f"]
+texture = ExtResource("4_5klac")
+modulate_color = Color(0.27032042, 0.27032042, 0.27032042, 1)
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1y3wu"]
 texture = ExtResource("5_lsdqh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5klac"]
+texture = ExtResource("5_lsdqh")
+modulate_color = Color(0.6556657, 0.6556657, 0.6556657, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lsdqh"]
+texture = ExtResource("5_lsdqh")
+modulate_color = Color(0.6556657, 0.6556657, 0.6556657, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jiymt"]
+texture = ExtResource("5_lsdqh")
+modulate_color = Color(0.6556657, 0.6556657, 0.6556657, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bgtsx"]
+texture = ExtResource("5_lsdqh")
+modulate_color = Color(0.6556657, 0.6556657, 0.6556657, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7d4dl"]
 texture = ExtResource("6_jiymt")
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kaxbk"]
+texture = ExtResource("6_jiymt")
+modulate_color = Color(0.6556657, 0.6556657, 0.6556657, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0nobx"]
+texture = ExtResource("6_jiymt")
+modulate_color = Color(0.6556657, 0.6556657, 0.6556657, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iyrh0"]
+texture = ExtResource("6_jiymt")
+modulate_color = Color(0.6556657, 0.6556657, 0.6556657, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8jgmr"]
+texture = ExtResource("6_jiymt")
+modulate_color = Color(0.6556657, 0.6556657, 0.6556657, 1)
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hp50w"]
 texture = ExtResource("7_bgtsx")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5klac"]
+bg_color = Color(0.11764706, 0.105882354, 0.21960784, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_arv2f"]
+bg_color = Color(0.11764706, 0.105882354, 0.21960784, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.76077104, 0.85671175, 0.31129947, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
 
 [node name="MainMenu" type="Control" unique_id=2050778142]
 layout_mode = 3
@@ -108,16 +159,32 @@ horizontal_alignment = 1
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/normal = SubResource("StyleBoxTexture_xct66")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxTexture_xct66")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_arv2f")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxTexture_xct66")
+theme_override_styles/hover = SubResource("StyleBoxTexture_arv2f")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxTexture_xct66")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_xct66")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_xct66")
+theme_override_styles/focus = SubResource("StyleBoxTexture_arv2f")
 
 [node name="LevelsButton" type="Button" parent="VBoxContainer" unique_id=2003519219]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/normal = SubResource("StyleBoxTexture_1y3wu")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_5klac")
+theme_override_styles/hover = SubResource("StyleBoxTexture_lsdqh")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_jiymt")
+theme_override_styles/focus = SubResource("StyleBoxTexture_bgtsx")
 
 [node name="QuitButton" type="Button" parent="VBoxContainer" unique_id=1564560684]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/normal = SubResource("StyleBoxTexture_7d4dl")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_kaxbk")
+theme_override_styles/hover = SubResource("StyleBoxTexture_0nobx")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_iyrh0")
+theme_override_styles/focus = SubResource("StyleBoxTexture_8jgmr")
 
 [node name="SettingsButton" type="Button" parent="." unique_id=1152424886]
 layout_mode = 1
@@ -148,6 +215,7 @@ offset_right = 279.25
 offset_bottom = 177.25
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_5klac")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="LevelsPanel" unique_id=244131377]
 layout_mode = 1
@@ -192,6 +260,7 @@ offset_right = 278.0
 offset_bottom = 179.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_arv2f")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel" unique_id=1822667775]
 layout_mode = 1
@@ -204,13 +273,8 @@ grow_vertical = 2
 [node name="Label" type="Label" parent="SettingsPanel/VBoxContainer" unique_id=1046131097]
 layout_mode = 2
 size_flags_horizontal = 4
+size_flags_vertical = 6
 text = "Налаштування"
-
-[node name="FullscreenCheck" type="CheckButton" parent="SettingsPanel/VBoxContainer" unique_id=1779375116]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 3
-text = "Повноекранний режим"
 
 [node name="Label2" type="Label" parent="SettingsPanel/VBoxContainer" unique_id=47057769]
 layout_mode = 2
@@ -226,8 +290,12 @@ step = 0.05
 value = 1.0
 
 [node name="CloseSettingsBtn" type="Button" parent="SettingsPanel/VBoxContainer" unique_id=62766715]
+custom_minimum_size = Vector2(160, 45)
+custom_maximum_size = Vector2(160, 50)
 layout_mode = 2
-size_flags_vertical = 3
+size_flags_horizontal = 4
+size_flags_vertical = 6
+size_flags_stretch_ratio = 0.64
 text = "Закрити"
 
 [node name="CoinCounter" type="TextureRect" parent="." unique_id=1730602653]
@@ -242,6 +310,15 @@ offset_bottom = 75.0
 grow_horizontal = 0
 texture = ExtResource("9_0nobx")
 expand_mode = 1
+
+[node name="Label" type="Label" parent="CoinCounter" unique_id=1357773596]
+layout_mode = 0
+offset_left = 62.0
+offset_top = 11.0
+offset_right = 116.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 22
+text = "0"
 
 [node name="SettingsTextureButton" type="TextureButton" parent="." unique_id=820084236]
 layout_mode = 1
@@ -261,9 +338,9 @@ texture_normal = ExtResource("7_bgtsx")
 [connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
 [connection signal="pressed" from="LevelsPanel/VBoxContainer/Level1Btn" to="." method="_on_level_1_btn_pressed"]
 [connection signal="pressed" from="LevelsPanel/VBoxContainer/Level2Btn" to="." method="_on_level_2_btn_pressed"]
+[connection signal="pressed" from="LevelsPanel/VBoxContainer/Level3Btn" to="." method="_on_level_3_btn_pressed"]
 [connection signal="pressed" from="LevelsPanel/VBoxContainer/CloseLevelsBtn" to="." method="_on_close_levels_btn_pressed"]
-[connection signal="toggled" from="SettingsPanel/VBoxContainer/FullscreenCheck" to="." method="_on_fullscreen_check_toggled"]
 [connection signal="value_changed" from="SettingsPanel/VBoxContainer/VolumeSlider" to="." method="_on_volume_slider_value_changed"]
-[connection signal="pressed" from="SettingsPanel/VBoxContainer/CloseSettingsBtn" to="." method="_on_close_settings_btn_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/CloseSettingsBtn" to="." method="_on_button_close_settings_btn_pressed"]
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/CloseSettingsBtn" to="." method="_on_close_settings_btn_pressed"]
 [connection signal="pressed" from="SettingsTextureButton" to="." method="_on_settings_button_pressed"]

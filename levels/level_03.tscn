@@ -1,5 +1,13 @@
 [gd_scene format=3 uid="uid://dhoeth6i22q5k"]
 
 [ext_resource type="PackedScene" uid="uid://dmvtmghqsvq3d" path="res://levels/level_0.tscn" id="1_0mo0b"]
+[ext_resource type="PackedScene" uid="uid://jq2yd1iqpqb7" path="res://entities/spike.tscn" id="2_85vqe"]
+[ext_resource type="PackedScene" uid="uid://bqfq0e0rnt0e2" path="res://entities/coin.tscn" id="3_p0vsl"]
 
 [node name="Level_03" unique_id=1414430089 instance=ExtResource("1_0mo0b")]
+
+[node name="Spike" parent="." index="6" unique_id=430132300 instance=ExtResource("2_85vqe")]
+position = Vector2(487, 747)
+
+[node name="Coin" parent="." index="7" unique_id=1690565858 instance=ExtResource("3_p0vsl")]
+position = Vector2(614, 669)

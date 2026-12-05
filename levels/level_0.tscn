@@ -3,16 +3,13 @@
 [ext_resource type="Texture2D" uid="uid://coch8nphnhx7y" path="res://assets/Background2.png" id="1_7d3si"]
 [ext_resource type="PackedScene" uid="uid://fibp1dp7ka36" path="res://entities/player.tscn" id="1_gg43x"]
 [ext_resource type="PackedScene" uid="uid://kmv76dl3o65p" path="res://entities/finish.tscn" id="1_q7ibo"]
-[ext_resource type="Script" uid="uid://bacbp8bsmv16e" path="res://ui/hud.gd" id="3_dm5o4"]
-[ext_resource type="Texture2D" uid="uid://bsaqwvqsdyf83" path="res://assets/menu.button.png" id="3_tfamw"]
-[ext_resource type="Texture2D" uid="uid://d35ibojbpf802" path="res://assets/coin_counter.png" id="4_dm5o4"]
 [ext_resource type="PackedScene" uid="uid://c2a6rnvk8niml" path="res://entities/block.tscn" id="4_gg43x"]
 [ext_resource type="Texture2D" uid="uid://bf8lcs6ph873p" path="res://assets/menu_player.png" id="4_jum3j"]
 [ext_resource type="Texture2D" uid="uid://bcgjbyme7mgyg" path="res://assets/road.png" id="5_jum3j"]
 [ext_resource type="PackedScene" uid="uid://buhe57vhepjxs" path="res://ui/hud.tscn" id="6_q7ibo"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_by8ks"]
-size = Vector2(5000, 50)
+size = Vector2(10000, 50)
 
 [node name="Level_01" type="Node2D" unique_id=1414430089]
 position = Vector2(-3, 16)
@@ -22,43 +19,23 @@ position = Vector2(1096, 435.5)
 scale = Vector2(1.2344983, 1.0338218)
 texture = ExtResource("1_7d3si")
 
-[node name="HUD" parent="." unique_id=1133548324 instance=ExtResource("6_q7ibo")]
-script = ExtResource("3_dm5o4")
+[node name="GameBackground2" type="Sprite2D" parent="." unique_id=1103730935]
+position = Vector2(3295, 436)
+scale = Vector2(1.2328073, 1.0394589)
+texture = ExtResource("1_7d3si")
 
-[node name="TopBar" type="Control" parent="HUD" unique_id=1821772853]
-layout_mode = 3
-anchors_preset = 0
-offset_right = 168.0
-offset_bottom = 76.0
-
-[node name="MenuButton" type="TextureButton" parent="HUD/TopBar" unique_id=1725097305]
-layout_mode = 0
-offset_left = 994.0
-offset_right = 1157.0
-offset_bottom = 76.0
-size_flags_horizontal = 4
-size_flags_vertical = 0
-texture_normal = ExtResource("3_tfamw")
-
-[node name="CoinIcon" type="TextureRect" parent="HUD/TopBar" unique_id=1420406563]
-layout_mode = 0
-offset_left = 4.0
-offset_top = 7.0
-offset_right = 136.0
-offset_bottom = 67.0
-texture = ExtResource("4_dm5o4")
-expand_mode = 1
+[node name="HUD" parent="." unique_id=1835810380 instance=ExtResource("6_q7ibo")]
 
 [node name="Player" parent="." unique_id=1279674692 instance=ExtResource("1_gg43x")]
-position = Vector2(158, 740)
+position = Vector2(158, 739)
 
 [node name="PlayerSprite" type="Sprite2D" parent="Player" unique_id=1268686644]
-position = Vector2(41.999996, -34.000008)
+position = Vector2(42, -53)
 scale = Vector2(0.15692641, 0.13849074)
 texture = ExtResource("4_jum3j")
 
 [node name="Finish" parent="." unique_id=738538945 instance=ExtResource("1_q7ibo")]
-position = Vector2(1930, 717)
+position = Vector2(1930, 604)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1904607111]
 position = Vector2(571, 600)
@@ -76,10 +53,9 @@ offset_bottom = 474.0
 color = Color(0.2206427, 0.370645, 0.14777039, 1)
 
 [node name="GrassTexture" type="Sprite2D" parent="StaticBody2D" unique_id=1605514653]
-position = Vector2(526.00006, 246.43745)
+position = Vector2(526, 243.43744)
 scale = Vector2(1.2389582, 1.1364502)
 texture = ExtResource("5_jum3j")
 
 [node name="Block" parent="." unique_id=1508995220 instance=ExtResource("4_gg43x")]
-
-[connection signal="pressed" from="HUD/TopBar/MenuButton" to="HUD" method="_on_menu_button_pressed"]
+tile_map_data = PackedByteArray(0, 0, 8, 0, 11, 0, 2, 0, 0, 0, 0, 0, 0, 0, 9, 0, 11, 0, 2, 0, 0, 0, 0, 0, 0, 0, 10, 0, 11, 0, 2, 0, 0, 0, 0, 0, 0, 0, 11, 0, 11, 0, 2, 0, 0, 0, 0, 0, 0, 0)

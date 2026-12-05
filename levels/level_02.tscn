@@ -1,8 +1,27 @@
-[gd_scene format=3 uid="uid://bkpjlhaiaahbl"]
+[gd_scene format=4 uid="uid://bkpjlhaiaahbl"]
 
 [ext_resource type="PackedScene" uid="uid://dmvtmghqsvq3d" path="res://levels/level_0.tscn" id="1_nnn84"]
+[ext_resource type="PackedScene" uid="uid://bqfq0e0rnt0e2" path="res://entities/coin.tscn" id="2_g685p"]
 
 [node name="Level_02" unique_id=1414430089 instance=ExtResource("1_nnn84")]
 
-[node name="Finish" parent="." index="2" unique_id=738538945]
+[node name="Player" parent="." index="2" unique_id=1279674692]
+position = Vector2(158, 737)
+
+[node name="PlayerSprite" parent="Player" index="3" unique_id=1268686644]
+position = Vector2(43, -50)
+
+[node name="Finish" parent="." index="3" unique_id=738538945]
 position = Vector2(1503, 719)
+
+[node name="Block" parent="." index="5" unique_id=1508995220]
+tile_map_data = PackedByteArray("AAAJAAsAAgAAAAAAAAAKAAsAAgAAAAAAAAALAAsAAgAAAAAAAAAMAAsAAgAAAAAAAAALAAoAAgAAAAAAAAAKAAoAAgAAAAAAAAA=")
+
+[node name="Coin" parent="." index="6" unique_id=1690565858 instance=ExtResource("2_g685p")]
+position = Vector2(982, 671)
+
+[node name="Coin2" parent="." index="7" unique_id=1540098217 instance=ExtResource("2_g685p")]
+position = Vector2(441, 680)
+
+[node name="Coin3" parent="." index="8" unique_id=1843509629 instance=ExtResource("2_g685p")]
+position = Vector2(772, 580)

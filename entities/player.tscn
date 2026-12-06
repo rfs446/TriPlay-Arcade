@@ -18,8 +18,10 @@ texture = ExtResource("2_b0kkn")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1947922982]
 position = Vector2(0, -180)
+offset = Vector2(0, 100)
+zoom = Vector2(0.85, 0.85)
 limit_left = -5
 limit_top = -9999933
 limit_right = 10000002
-limit_bottom = 1000
+limit_bottom = 850
 position_smoothing_enabled = true

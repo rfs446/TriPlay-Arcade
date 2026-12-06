@@ -1,13 +1,72 @@
 [gd_scene format=3 uid="uid://dhoeth6i22q5k"]
 
-[ext_resource type="PackedScene" uid="uid://dmvtmghqsvq3d" path="res://levels/level_0.tscn" id="1_0mo0b"]
+[ext_resource type="Texture2D" uid="uid://coch8nphnhx7y" path="res://assets/Background2.png" id="1_0bj1y"]
 [ext_resource type="PackedScene" uid="uid://jq2yd1iqpqb7" path="res://entities/spike.tscn" id="2_85vqe"]
+[ext_resource type="PackedScene" uid="uid://buhe57vhepjxs" path="res://ui/hud.tscn" id="2_6181x"]
+[ext_resource type="PackedScene" uid="uid://fibp1dp7ka36" path="res://entities/player.tscn" id="3_j4ks3"]
 [ext_resource type="PackedScene" uid="uid://bqfq0e0rnt0e2" path="res://entities/coin.tscn" id="3_p0vsl"]
+[ext_resource type="Texture2D" uid="uid://bf8lcs6ph873p" path="res://assets/menu_player.png" id="4_5pqto"]
+[ext_resource type="PackedScene" uid="uid://kmv76dl3o65p" path="res://entities/finish.tscn" id="5_wrb7r"]
+[ext_resource type="Texture2D" uid="uid://bcgjbyme7mgyg" path="res://assets/road.png" id="6_gj5ie"]
+[ext_resource type="PackedScene" uid="uid://c2a6rnvk8niml" path="res://entities/block.tscn" id="9_xgj7h"]
+[ext_resource type="PackedScene" uid="uid://c86ui872yfb71" path="res://entities/jump_pad.tscn" id="10_l32du"]
 
-[node name="Level_03" unique_id=1414430089 instance=ExtResource("1_0mo0b")]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_by8ks"]
+size = Vector2(10000, 50)
 
-[node name="Spike" parent="." index="6" unique_id=430132300 instance=ExtResource("2_85vqe")]
+[node name="Level_03" type="Node2D" unique_id=1414430089]
+position = Vector2(-3, 16)
+
+[node name="GameBackground" type="Sprite2D" parent="." unique_id=402822630]
+position = Vector2(1096, 435.5)
+scale = Vector2(1.2344983, 1.0338218)
+texture = ExtResource("1_0bj1y")
+
+[node name="GameBackground2" type="Sprite2D" parent="." unique_id=1103730935]
+position = Vector2(3284.75, 411.25)
+scale = Vector2(1.2342165, 1.0839909)
+texture = ExtResource("1_0bj1y")
+
+[node name="HUD" parent="." unique_id=1835810380 instance=ExtResource("2_6181x")]
+
+[node name="Player" parent="." unique_id=1279674692 instance=ExtResource("3_j4ks3")]
+position = Vector2(158, 739)
+
+[node name="PlayerSprite" type="Sprite2D" parent="Player" unique_id=1268686644]
+position = Vector2(42, -53)
+scale = Vector2(0.15692641, 0.13849074)
+texture = ExtResource("4_5pqto")
+
+[node name="Finish" parent="." unique_id=738538945 instance=ExtResource("5_wrb7r")]
+position = Vector2(2129, 723)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1904607111]
+position = Vector2(571, 600)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=342476468]
+position = Vector2(20, 196)
+shape = SubResource("RectangleShape2D_by8ks")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D/CollisionShape2D" unique_id=1435634095]
+visible = false
+offset_left = -1388.0
+offset_top = -26.0
+offset_right = 3612.0
+offset_bottom = 474.0
+color = Color(0.2206427, 0.370645, 0.14777039, 1)
+
+[node name="GrassTexture" type="Sprite2D" parent="StaticBody2D" unique_id=1605514653]
+position = Vector2(526, 243.43744)
+scale = Vector2(1.2389582, 1.1364502)
+texture = ExtResource("6_gj5ie")
+
+[node name="Spike" parent="." unique_id=430132300 instance=ExtResource("2_85vqe")]
 position = Vector2(487, 747)
 
-[node name="Coin" parent="." index="7" unique_id=1690565858 instance=ExtResource("3_p0vsl")]
+[node name="Coin" parent="." unique_id=1690565858 instance=ExtResource("3_p0vsl")]
 position = Vector2(614, 669)
+
+[node name="Block" parent="." unique_id=1508995220 instance=ExtResource("9_xgj7h")]
+tile_map_data = PackedByteArray(0, 0, 8, 0, 11, 0, 2, 0, 0, 0, 0, 0, 0, 0)
+
+[node name="JumpPad" parent="." unique_id=1049281196 instance=ExtResource("10_l32du")]

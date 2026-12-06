@@ -7,6 +7,9 @@
 [ext_resource type="Texture2D" uid="uid://bf8lcs6ph873p" path="res://assets/menu_player.png" id="4_jum3j"]
 [ext_resource type="Texture2D" uid="uid://bcgjbyme7mgyg" path="res://assets/road.png" id="5_jum3j"]
 [ext_resource type="PackedScene" uid="uid://buhe57vhepjxs" path="res://ui/hud.tscn" id="6_q7ibo"]
+[ext_resource type="PackedScene" uid="uid://bqfq0e0rnt0e2" path="res://entities/coin.tscn" id="8_dm5o4"]
+[ext_resource type="PackedScene" uid="uid://jq2yd1iqpqb7" path="res://entities/spike.tscn" id="9_obtcn"]
+[ext_resource type="PackedScene" uid="uid://c86ui872yfb71" path="res://entities/jump_pad.tscn" id="10_2ro2b"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_by8ks"]
 size = Vector2(10000, 50)
@@ -35,7 +38,7 @@ scale = Vector2(0.15692641, 0.13849074)
 texture = ExtResource("4_jum3j")
 
 [node name="Finish" parent="." unique_id=738538945 instance=ExtResource("1_q7ibo")]
-position = Vector2(1930, 604)
+position = Vector2(1983, 728)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1904607111]
 position = Vector2(571, 600)
@@ -58,4 +61,26 @@ scale = Vector2(1.2389582, 1.1364502)
 texture = ExtResource("5_jum3j")
 
 [node name="Block" parent="." unique_id=1508995220 instance=ExtResource("4_gg43x")]
-tile_map_data = PackedByteArray(0, 0, 8, 0, 11, 0, 2, 0, 0, 0, 0, 0, 0, 0, 9, 0, 11, 0, 2, 0, 0, 0, 0, 0, 0, 0, 10, 0, 11, 0, 2, 0, 0, 0, 0, 0, 0, 0, 11, 0, 11, 0, 2, 0, 0, 0, 0, 0, 0, 0)
+tile_map_data = PackedByteArray(0, 0, 8, 0, 11, 0, 2, 0, 0, 0, 0, 0, 0, 0)
+
+[node name="JumpPad" parent="." unique_id=1049281196 instance=ExtResource("10_2ro2b")]
+position = Vector2(1012, 751)
+bounce_force = -600.0
+
+[node name="Spike" parent="." unique_id=430132300 instance=ExtResource("9_obtcn")]
+position = Vector2(1117, 746)
+
+[node name="Spike2" parent="." unique_id=610907850 instance=ExtResource("9_obtcn")]
+position = Vector2(1172, 746)
+
+[node name="Spike3" parent="." unique_id=1496661904 instance=ExtResource("9_obtcn")]
+position = Vector2(1220, 744)
+
+[node name="Coin" parent="." unique_id=1690565858 instance=ExtResource("8_dm5o4")]
+position = Vector2(547, 668)
+
+[node name="Coin2" parent="." unique_id=1977093213 instance=ExtResource("8_dm5o4")]
+position = Vector2(1169, 613)
+
+[node name="Coin3" parent="." unique_id=1430783117 instance=ExtResource("8_dm5o4")]
+position = Vector2(1486, 741)

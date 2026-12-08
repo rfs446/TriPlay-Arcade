@@ -9,18 +9,110 @@
 [ext_resource type="Texture2D" uid="uid://by1gq6cfsgsk6" path="res://assets/button_settings.png" id="7_bgtsx"]
 [ext_resource type="Texture2D" uid="uid://bxovmck50wsko" path="res://assets/logo.png" id="8_kaxbk"]
 [ext_resource type="Texture2D" uid="uid://d35ibojbpf802" path="res://assets/coin_counter.png" id="9_0nobx"]
+[ext_resource type="Texture2D" uid="uid://csovdcu3ijjku" path="res://assets/Button - COMPONENT_ button-with-icon.png" id="9_5klac"]
+[ext_resource type="Texture2D" uid="uid://dd5fr1uk31dkt" path="res://assets/1 рівень.png" id="9_jiymt"]
+[ext_resource type="Texture2D" uid="uid://drroc7kx1wq1x" path="res://assets/2 рівень.png" id="10_0nobx"]
+[ext_resource type="Texture2D" uid="uid://dmoe4s5vp0j0d" path="res://assets/Button -with-icon.png" id="10_lsdqh"]
+[ext_resource type="Texture2D" uid="uid://kb0yqonwsq03" path="res://assets/3 рівень.png" id="11_iyrh0"]
+[ext_resource type="Texture2D" uid="uid://p1fk556y7sqy" path="res://assets/назад.png" id="12_8jgmr"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xct66"]
+texture = ExtResource("4_5klac")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i5ydv"]
+texture = ExtResource("4_5klac")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_s1050"]
 texture = ExtResource("4_5klac")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1y3wu"]
 texture = ExtResource("5_lsdqh")
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_racxt"]
+texture = ExtResource("5_lsdqh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dooca"]
+texture = ExtResource("5_lsdqh")
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7d4dl"]
+texture = ExtResource("6_jiymt")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dbfs1"]
+texture = ExtResource("6_jiymt")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rqnt3"]
 texture = ExtResource("6_jiymt")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hp50w"]
 texture = ExtResource("7_bgtsx")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q75kt"]
+bg_color = Color(0.57040477, 0.52083826, 0.99907094, 0.627451)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lsdqh"]
+texture = ExtResource("9_jiymt")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bgtsx"]
+texture = ExtResource("9_jiymt")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jiymt"]
+texture = ExtResource("9_jiymt")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kaxbk"]
+texture = ExtResource("10_0nobx")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0nobx"]
+texture = ExtResource("10_0nobx")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iyrh0"]
+texture = ExtResource("10_0nobx")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8jgmr"]
+texture = ExtResource("11_iyrh0")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_q75kt"]
+texture = ExtResource("11_iyrh0")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0i0gl"]
+texture = ExtResource("11_iyrh0")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jqly5"]
+texture = ExtResource("12_8jgmr")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pbm0j"]
+texture = ExtResource("12_8jgmr")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_sb7pk"]
+texture = ExtResource("12_8jgmr")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_arv2f"]
+bg_color = Color(1, 0.8784314, 0.72156864, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.64705884, 0.5411765, 0.60784316, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="ImageTexture" id="ImageTexture_lsdqh"]
+resource_local_to_scene = true
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lsdqh"]
+bg_color = Color(0.70980394, 0.54901963, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bgtsx"]
+bg_color = Color(0.44313726, 0.21960784, 0.84705883, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
 
 [node name="MainMenu" type="Control" unique_id=2050778142]
 layout_mode = 3
@@ -108,16 +200,22 @@ horizontal_alignment = 1
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/normal = SubResource("StyleBoxTexture_xct66")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_i5ydv")
+theme_override_styles/hover = SubResource("StyleBoxTexture_s1050")
 
 [node name="LevelsButton" type="Button" parent="VBoxContainer" unique_id=2003519219]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/normal = SubResource("StyleBoxTexture_1y3wu")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_racxt")
+theme_override_styles/hover = SubResource("StyleBoxTexture_dooca")
 
 [node name="QuitButton" type="Button" parent="VBoxContainer" unique_id=1564560684]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/normal = SubResource("StyleBoxTexture_7d4dl")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_dbfs1")
+theme_override_styles/hover = SubResource("StyleBoxTexture_rqnt3")
 
 [node name="SettingsButton" type="Button" parent="." unique_id=1152424886]
 layout_mode = 1
@@ -148,6 +246,7 @@ offset_right = 279.25
 offset_bottom = 177.25
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_q75kt")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="LevelsPanel" unique_id=244131377]
 layout_mode = 1
@@ -160,23 +259,32 @@ grow_vertical = 2
 [node name="Level1Btn" type="Button" parent="LevelsPanel/VBoxContainer" unique_id=746952603]
 layout_mode = 2
 size_flags_vertical = 3
-text = "РІвень 1"
+theme_override_styles/normal = SubResource("StyleBoxTexture_lsdqh")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_bgtsx")
+theme_override_styles/hover = SubResource("StyleBoxTexture_jiymt")
 
 [node name="Level2Btn" type="Button" parent="LevelsPanel/VBoxContainer" unique_id=1858998377]
 layout_mode = 2
 size_flags_vertical = 3
-text = "Рівень 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_kaxbk")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_0nobx")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iyrh0")
+text = "
 "
 
 [node name="Level3Btn" type="Button" parent="LevelsPanel/VBoxContainer" unique_id=1959248467]
 layout_mode = 2
 size_flags_vertical = 3
-text = "Рівень 3"
+theme_override_styles/normal = SubResource("StyleBoxTexture_8jgmr")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_q75kt")
+theme_override_styles/hover = SubResource("StyleBoxTexture_0i0gl")
 
 [node name="CloseLevelsBtn" type="Button" parent="LevelsPanel/VBoxContainer" unique_id=1924312890]
 layout_mode = 2
 size_flags_vertical = 3
-text = "Назад"
+theme_override_styles/normal = SubResource("StyleBoxTexture_jqly5")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_pbm0j")
+theme_override_styles/hover = SubResource("StyleBoxTexture_sb7pk")
 
 [node name="SettingsPanel" type="Panel" parent="." unique_id=2105148027]
 visible = false
@@ -186,12 +294,21 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -279.0
-offset_top = -178.0
-offset_right = 278.0
-offset_bottom = 179.0
+offset_left = -450.0
+offset_top = -300.0
+offset_right = 450.0
+offset_bottom = 300.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="SettingsBackground" type="Panel" parent="SettingsPanel" unique_id=1048917831]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_arv2f")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel" unique_id=1822667775]
 layout_mode = 1
@@ -200,8 +317,16 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="SettingsTitleTextureButton" type="TextureButton" parent="SettingsPanel/VBoxContainer" unique_id=1434043442]
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("9_5klac")
 
 [node name="Label" type="Label" parent="SettingsPanel/VBoxContainer" unique_id=1046131097]
+visible = false
 layout_mode = 2
 size_flags_horizontal = 4
 text = "Налаштування"
@@ -210,25 +335,35 @@ text = "Налаштування"
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.35686275, 0.20392157, 0.47843137, 1)
+theme_override_font_sizes/font_size = 20
 text = "Повноекранний режим"
 
 [node name="Label2" type="Label" parent="SettingsPanel/VBoxContainer" unique_id=47057769]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 10
+theme_override_colors/font_color = Color(0.35686275, 0.20392157, 0.47843137, 1)
+theme_override_font_sizes/font_size = 20
 text = "Гучність звуку:"
 
 [node name="VolumeSlider" type="HSlider" parent="SettingsPanel/VBoxContainer" unique_id=1378134201]
+custom_minimum_size = Vector2(450, 30)
 layout_mode = 2
 size_flags_vertical = 2
+theme_override_icons/grabber = SubResource("ImageTexture_lsdqh")
+theme_override_styles/slider = SubResource("StyleBoxFlat_lsdqh")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_bgtsx")
 max_value = 1.0
 step = 0.05
 value = 1.0
 
 [node name="CloseSettingsBtn" type="Button" parent="SettingsPanel/VBoxContainer" unique_id=62766715]
+custom_minimum_size = Vector2(450, 65)
 layout_mode = 2
+size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Закрити"
+icon = ExtResource("10_lsdqh")
 
 [node name="CoinCounter" type="TextureRect" parent="." unique_id=1730602653]
 layout_mode = 1

@@ -18,8 +18,8 @@ size = Vector2(5000, 50)
 position = Vector2(-3, 16)
 
 [node name="GameBackground" type="Sprite2D" parent="." unique_id=402822630]
-position = Vector2(1096, 435.5)
-scale = Vector2(1.2344983, 1.0338218)
+position = Vector2(1547.0001, 351.50003)
+scale = Vector2(1.7429539, 1.2232244)
 texture = ExtResource("1_7d3si")
 
 [node name="HUD" parent="." unique_id=1133548324 instance=ExtResource("6_q7ibo")]
@@ -33,9 +33,10 @@ offset_bottom = 76.0
 
 [node name="MenuButton" type="TextureButton" parent="HUD/TopBar" unique_id=1725097305]
 layout_mode = 0
-offset_left = 994.0
-offset_right = 1157.0
-offset_bottom = 76.0
+offset_left = 992.0
+offset_top = 3.0
+offset_right = 1155.0
+offset_bottom = 79.0
 size_flags_horizontal = 4
 size_flags_vertical = 0
 texture_normal = ExtResource("3_tfamw")

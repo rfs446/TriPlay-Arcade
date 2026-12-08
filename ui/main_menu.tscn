@@ -300,6 +300,7 @@ offset_right = 450.0
 offset_bottom = 300.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_arv2f")
 
 [node name="SettingsBackground" type="Panel" parent="SettingsPanel" unique_id=1048917831]
 layout_mode = 1
@@ -329,6 +330,7 @@ texture_normal = ExtResource("9_5klac")
 visible = false
 layout_mode = 2
 size_flags_horizontal = 4
+size_flags_vertical = 6
 text = "Налаштування"
 
 [node name="FullscreenCheck" type="CheckButton" parent="SettingsPanel/VBoxContainer" unique_id=1779375116]
@@ -378,6 +380,15 @@ grow_horizontal = 0
 texture = ExtResource("9_0nobx")
 expand_mode = 1
 
+[node name="Label" type="Label" parent="CoinCounter" unique_id=1357773596]
+layout_mode = 0
+offset_left = 62.0
+offset_top = 11.0
+offset_right = 116.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 22
+text = "0"
+
 [node name="SettingsTextureButton" type="TextureButton" parent="." unique_id=820084236]
 layout_mode = 1
 anchors_preset = 1
@@ -396,9 +407,9 @@ texture_normal = ExtResource("7_bgtsx")
 [connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
 [connection signal="pressed" from="LevelsPanel/VBoxContainer/Level1Btn" to="." method="_on_level_1_btn_pressed"]
 [connection signal="pressed" from="LevelsPanel/VBoxContainer/Level2Btn" to="." method="_on_level_2_btn_pressed"]
+[connection signal="pressed" from="LevelsPanel/VBoxContainer/Level3Btn" to="." method="_on_level_3_btn_pressed"]
 [connection signal="pressed" from="LevelsPanel/VBoxContainer/CloseLevelsBtn" to="." method="_on_close_levels_btn_pressed"]
-[connection signal="toggled" from="SettingsPanel/VBoxContainer/FullscreenCheck" to="." method="_on_fullscreen_check_toggled"]
 [connection signal="value_changed" from="SettingsPanel/VBoxContainer/VolumeSlider" to="." method="_on_volume_slider_value_changed"]
-[connection signal="pressed" from="SettingsPanel/VBoxContainer/CloseSettingsBtn" to="." method="_on_close_settings_btn_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/CloseSettingsBtn" to="." method="_on_button_close_settings_btn_pressed"]
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/CloseSettingsBtn" to="." method="_on_close_settings_btn_pressed"]
 [connection signal="pressed" from="SettingsTextureButton" to="." method="_on_settings_button_pressed"]

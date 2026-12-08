@@ -1,26 +1,31 @@
 [gd_scene format=3 uid="uid://buhe57vhepjxs"]
 
-[ext_resource type="Script" uid="uid://dj3fh8xyyi5o6" path="res://levels/label.gd" id="1_276te"]
-[ext_resource type="Script" uid="uid://6yem5icree6d" path="res://button.gd" id="2_546lt"]
+[ext_resource type="Script" uid="uid://bacbp8bsmv16e" path="res://ui/hud.gd" id="1_546lt"]
+[ext_resource type="Texture2D" uid="uid://bsaqwvqsdyf83" path="res://assets/menu.button.png" id="2_546lt"]
 
-[node name="HUD" type="CanvasLayer" unique_id=1133548324]
+[node name="HUD" type="CanvasLayer" unique_id=1835810380]
+script = ExtResource("1_546lt")
 
-[node name="Label" type="Label" parent="." unique_id=1592149118]
-offset_left = 20.0
-offset_top = 20.0
-offset_right = 101.0
-offset_bottom = 43.0
+[node name="Label" type="Label" parent="." unique_id=2095567132]
+offset_left = 45.0
+offset_top = 22.0
+offset_right = 126.0
+offset_bottom = 45.0
 text = "Монети: 0"
-script = ExtResource("1_276te")
 
-[node name="Button" type="Button" parent="." unique_id=1859444436]
-offset_left = 1070.0
-offset_top = 20.0
-offset_right = 1126.0
-offset_bottom = 51.0
+[node name="TopBar2" type="Control" parent="." unique_id=434512763]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 168.0
+offset_bottom = 76.0
+
+[node name="MenuButton" type="TextureButton" parent="TopBar2" unique_id=1731135692]
+layout_mode = 0
+offset_left = 994.0
+offset_right = 1157.0
+offset_bottom = 76.0
 size_flags_horizontal = 4
 size_flags_vertical = 0
-text = "Меню"
-script = ExtResource("2_546lt")
+texture_normal = ExtResource("2_546lt")
 
-[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="pressed" from="TopBar2/MenuButton" to="." method="_on_menu_button_pressed"]

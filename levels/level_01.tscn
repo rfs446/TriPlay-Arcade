@@ -142,6 +142,7 @@ position = Vector2(3380, 530)
 
 [node name="JumpPad3" parent="." unique_id=1740962526 instance=ExtResource("4_jpad")]
 position = Vector2(3540, 505)
+bounce_force = -730.0
 
 [node name="Coin15" parent="." unique_id=1689569142 instance=ExtResource("2_g685p")]
 position = Vector2(3640, 350)

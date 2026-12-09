@@ -6,7 +6,7 @@ var current_level: int = 1    # Номер поточного відкритог
 
 # Список усіх рівнів гри по порядку (перевір точні назви своїх файлів!)
 var levels: Array[String] = [
-	"res://levels/level_01.tscn",
+	"res://levels/level_0.tscn",
 	"res://levels/level_02.tscn",
 	"res://levels/level_03.tscn"
 ]

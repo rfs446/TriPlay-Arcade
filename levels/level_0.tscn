@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://dhoeth6i22q5k"]
+[gd_scene format=4 uid="uid://dhoeth6i22q5k"]
 
 [ext_resource type="Texture2D" uid="uid://coch8nphnhx7y" path="res://assets/Background2.png" id="1_0bj1y"]
 [ext_resource type="PackedScene" uid="uid://jq2yd1iqpqb7" path="res://entities/spike.tscn" id="2_85vqe"]
@@ -33,7 +33,7 @@ scale = Vector2(0.15692641, 0.13849074)
 texture = ExtResource("4_5pqto")
 
 [node name="Finish" parent="." unique_id=738538945 instance=ExtResource("5_wrb7r")]
-position = Vector2(2129, 723)
+position = Vector2(1796, 664)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1904607111]
 position = Vector2(571, 600)
@@ -56,12 +56,28 @@ scale = Vector2(3.1585505, 1.1364502)
 texture = ExtResource("6_gj5ie")
 
 [node name="Spike" parent="." unique_id=430132300 instance=ExtResource("2_85vqe")]
-position = Vector2(487, 747)
+position = Vector2(453, 745)
+
+[node name="Spike4" parent="." unique_id=230448389 instance=ExtResource("2_85vqe")]
+position = Vector2(1215, 743)
+
+[node name="Spike5" parent="." unique_id=1395172598 instance=ExtResource("2_85vqe")]
+position = Vector2(1411, 745)
+
+[node name="Spike6" parent="." unique_id=27557858 instance=ExtResource("2_85vqe")]
+position = Vector2(1600, 743)
+
+[node name="Spike2" parent="." unique_id=957404006 instance=ExtResource("2_85vqe")]
+position = Vector2(930, 745)
+
+[node name="Spike3" parent="." unique_id=207503661 instance=ExtResource("2_85vqe")]
+position = Vector2(978, 747)
 
 [node name="Coin" parent="." unique_id=1690565858 instance=ExtResource("3_p0vsl")]
 position = Vector2(614, 669)
 
 [node name="Block" parent="." unique_id=1508995220 instance=ExtResource("9_xgj7h")]
-tile_map_data = PackedByteArray(0, 0, 8, 0, 11, 0, 2, 0, 0, 0, 0, 0, 0, 0)
+tile_map_data = PackedByteArray("AAAIAAsAAgAAAAAAAAAQAAsAAgAAAAAAAAARAAsAAgAAAAAAAAAUAAsAAgAAAAAAAAAXAAsAAgAAAAAAAAAaAAsAAgAAAAAAAAAbAAsAAgAAAAAAAAAcAAsAAgAAAAAAAAA=")
 
 [node name="JumpPad" parent="." unique_id=1049281196 instance=ExtResource("10_l32du")]
+position = Vector2(817, 751)
